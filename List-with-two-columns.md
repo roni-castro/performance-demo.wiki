@@ -52,7 +52,6 @@ flashlight report flatlist.json flashlist.json custom-grid.json
 ## Results
 
 ### With dev mode off (npx expo start --no-dev --minify)
-The custom grid appears to offer a slight improvement.
 ![maestro_dev_mode_off](https://github.com/user-attachments/assets/4de1c9c7-75ee-4732-b9c3-be1065ae27b6)
 
 
@@ -65,6 +64,7 @@ Example of logs that impact performance
 ![Screenshot 2024-10-23 at 23 16 38](https://github.com/user-attachments/assets/ab82b7c5-7ac2-42b2-b57c-aad82d8e95f6)
 
 ## Conclusion
+The custom grid appears to offer a slight improvement.
 
 ### Flatlist
 It generates the log below in debug mode. In release mode the performance is good.
