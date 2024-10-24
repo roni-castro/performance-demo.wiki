@@ -90,5 +90,4 @@ According to the [docs](https://shopify.github.io/flash-list/docs/usage/#numcolu
 FlashList's rendered size is not usable. Either the height or width is too small (<2px). Please make sure that the parent view of the list has a valid size. FlashList will match the size of the parent.
 ```
 ### Custom grid
-* Solve the problem, but it's a limited solution eventhough it would work for  and spacing and alignments needs to be controlled by the dev
-
+Solve the problem, but it's a limited solution. Although it would work, spacing and alignment need to be controlled by the developer.
