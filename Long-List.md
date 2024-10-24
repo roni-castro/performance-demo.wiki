@@ -49,7 +49,8 @@ flashlight report longListFlatList.json longListFlashList.json longListScrollVie
 ## Results
 
 ### With dev mode off (npx expo start --no-dev --minify)
-![long_list_performance_result_no_dev_mode](https://github.com/user-attachments/assets/510e98c3-1aad-438f-8911-c568f8dc72f1)
+![long_list_performance_result_no_dev_mode](https://github.com/user-attachments/assets/b2cb1722-6c15-4713-96df-b76782ec12cc)
+
 
 ## Conclusion
 
