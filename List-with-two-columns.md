@@ -67,7 +67,7 @@ Example of logs that impact performance
 ## Conclusion
 
 ### Flatlist
-It generates the log
+It generates the log below in debug mode. In release mode the performance is good.
 ```
 VirtualizedList: You have a large list that is slow to update - make sure your renderItem function renders components that follow React performance best practices like PureComponent, shouldComponentUpdate, etc. {"contentLength": 17873.818359375, "dt": 1454, "prevDt": 3746}
 ```
@@ -90,5 +90,5 @@ According to the [docs](https://shopify.github.io/flash-list/docs/usage/#numcolu
 FlashList's rendered size is not usable. Either the height or width is too small (<2px). Please make sure that the parent view of the list has a valid size. FlashList will match the size of the parent.
 ```
 ### Custom grid
-* Solve the problem, but it's a limited solution and spacing and alignments needs to be controlled by the dev
+* Solve the problem, but it's a limited solution eventhough it would work for  and spacing and alignments needs to be controlled by the dev
 
