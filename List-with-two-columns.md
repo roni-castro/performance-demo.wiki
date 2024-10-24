@@ -52,6 +52,7 @@ flashlight report flatlist.json flashlist.json custom-grid.json
 ### With dev mode off (npx expo start --no-dev --minify)
 The custom grid appears to offer a slight improvement.
 ![maestro_dev_mode_off](https://github.com/user-attachments/assets/f153ef2c-ac33-40f5-b1c9-b7c655df4d35)
+![maestro_dev_mode_off_2](https://github.com/user-attachments/assets/4de1c9c7-75ee-4732-b9c3-be1065ae27b6)
 
 
 ### With dev mode on and no cache (npx expo start --clear)
