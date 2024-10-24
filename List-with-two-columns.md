@@ -15,6 +15,8 @@ Examples:
 ### How the tests were done
 An end-to-end (E2E) test was conducted where the app is opened, a button for each solution is tapped to start the performance test, and a list is scrolled 5 times. Each test is repeated 4 times.
 
+https://github.com/user-attachments/assets/cc37e645-0060-4425-96cd-7fe9d3bf5607
+
 The solutions tested are:
 
 1. A grid with two columns using the FlatList component.
@@ -51,8 +53,7 @@ flashlight report flatlist.json flashlist.json custom-grid.json
 
 ### With dev mode off (npx expo start --no-dev --minify)
 The custom grid appears to offer a slight improvement.
-![maestro_dev_mode_off](https://github.com/user-attachments/assets/f153ef2c-ac33-40f5-b1c9-b7c655df4d35)
-![maestro_dev_mode_off_2](https://github.com/user-attachments/assets/4de1c9c7-75ee-4732-b9c3-be1065ae27b6)
+![maestro_dev_mode_off](https://github.com/user-attachments/assets/4de1c9c7-75ee-4732-b9c3-be1065ae27b6)
 
 
 ### With dev mode on and no cache (npx expo start --clear)
