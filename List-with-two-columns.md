@@ -26,21 +26,21 @@ The solutions tested are:
 ```shell
 # 1. A grid with two columns using the **Flat**List component.
 flashlight test --bundleId com.ronicesarrc.performance.demo \
-  --testCommand "maestro test e2e/flatList/flatListGrid.yaml" \
+  --testCommand "maestro test e2e/listWithTwoColumns/flatListGrid.yaml" \
   --iterationCount 4 \
   --resultsFilePath flatlist.json \
   --resultsTitle "FlatList"
 
 # 2. A grid with two columns using the **Flash**List component.
 flashlight test --bundleId com.ronicesarrc.performance.demo \
-  --testCommand "maestro test e2e/flatList/flashListGrid.yaml" \
+  --testCommand "maestro test e2e/listWithTwoColumns/flashListGrid.yaml" \
   --iterationCount 4 \
   --resultsFilePath flashlist.json \
   --resultsTitle "Flashlist"
 
 # 3. A custom grid with two columns using flexbox for layout.
 flashlight test --bundleId com.ronicesarrc.performance.demo \
-  --testCommand "maestro test e2e/flatList/customGrid.yaml" \
+  --testCommand "maestro test e2e/listWithTwoColumns/customGrid.yaml" \
   --iterationCount 4 \
   --resultsFilePath custom-grid.json \
   --resultsTitle "Custom Grid"
