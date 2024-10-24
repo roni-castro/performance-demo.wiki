@@ -72,7 +72,9 @@ VirtualizedList: You have a large list that is slow to update - make sure your r
 ```
 
 ### Flashlist
-* Did not respect the styles to fit the available space on odd items of the last item, and also some items have different height
+* Did not respect the styles to fit the available space on odd items of the last item, and also some items have different height.
+According to the [docs](https://shopify.github.io/flash-list/docs/usage/#numcolumns) items should all be the same height-masonry layouts are not supported.
+
 ![Screenshot 2024-10-24 at 00 18 44](https://github.com/user-attachments/assets/1a9e0dea-f7db-4e1a-b161-3f3fabd95b0b)
 * Had a problem of on end reached not triggering the first list in a random way, when both lists were from Flashlist.
 * Had to fix this problem by using the code below https://github.com/Shopify/flash-list/issues/730
