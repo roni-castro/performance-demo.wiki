@@ -59,6 +59,7 @@ flashlight report flatlist.json flashlist.json custom-grid.json
 ![maestro_dev_mode_on](https://github.com/user-attachments/assets/f2c72fc0-6b09-4879-93f4-87bec7b5b9e3)
 
 When checking performance, always use `--no-dev --minify` to obtain realistic results. This is important because if logs or development tools are included in the build, they can lead to false positives in performance issues. By excluding development dependencies and minimizing the output, you can more accurately assess the application's performance in a production-like environment.
+[Reference](https://reactnative.dev/docs/performance#running-in-development-mode-devtrue)
 
 Example of logs that impact performance
 ![Screenshot 2024-10-23 at 23 16 38](https://github.com/user-attachments/assets/ab82b7c5-7ac2-42b2-b57c-aad82d8e95f6)
