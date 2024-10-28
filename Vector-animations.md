@@ -49,8 +49,8 @@ flashlight report $REPORTS_PATH --output-dir $REPORTS_PATH
     ![no internet does not show animation](https://github.com/user-attachments/assets/08095a49-6457-44f9-9154-795e93e8f0e4)
   * The local animation file increases the bundle size by 27.4KB in development mode or 22.8KB in release mode.
 
-    Without lottie local animation (244.3KB total bundle in dev mode)
+    Without lottie local animation (dev mode)
     ![without lottie animation file](https://github.com/user-attachments/assets/7d48fa28-fc10-4fd5-a967-85644baeeb37)
 
-    With lottie local animation (271.6KB total bundle in dev mode)
+    With lottie local animation (dev mode)
     ![with lottie file](https://github.com/user-attachments/assets/16ebeac1-3449-4847-9c37-d3f0cee8a0ff)
