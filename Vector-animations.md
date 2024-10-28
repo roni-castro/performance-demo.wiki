@@ -41,14 +41,16 @@ flashlight report $REPORTS_PATH --output-dir $REPORTS_PATH
 
 ## Conclusion
 * Lottie
-  * The lib adds 12.1KB to the bundle.
+  * The lib adds 12.1KB in dev mode or 5.3KB in release mode to the bundle.
     ![Screenshot 2024-10-28 at 17 06 57](https://github.com/user-attachments/assets/0c4b276a-a0ad-4b4a-934c-192f21082e57)
   * The remote animation file consumes more RAM memory, but it does not increase the bundle size (Using Expo Atlas).
   * The remote animation needs internet connection at least once to download the animation, otherwise it would show nothing.
 
-    ![Screenshot 2024-10-28 at 17 14 16](https://github.com/user-attachments/assets/08095a49-6457-44f9-9154-795e93e8f0e4)
-  * The local animation file adds 27.4KB to the bundle (size of the animation file).
-    Without lottie local animation (244.3KB total bundle)
+    ![no internet does not show animation](https://github.com/user-attachments/assets/08095a49-6457-44f9-9154-795e93e8f0e4)
+  * The local animation file increases the bundle size by 27.4KB in development mode or 22.8KB in release mode.
+
+    Without lottie local animation (244.3KB total bundle in dev mode)
     ![without lottie animation file](https://github.com/user-attachments/assets/7d48fa28-fc10-4fd5-a967-85644baeeb37)
-    With lottie local animation (271.6KB total bundle)
+
+    With lottie local animation (271.6KB total bundle in dev mode)
     ![with lottie file](https://github.com/user-attachments/assets/16ebeac1-3449-4847-9c37-d3f0cee8a0ff)
