@@ -1,6 +1,6 @@
 ## Performance test for Vector animation - Lottie
 
-## What will be tested
+### What will be tested
 A animation using vector libs, like Lottie and Rive
 
 ### How the tests were done
