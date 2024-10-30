@@ -101,13 +101,12 @@ Yes, this demo app was reduced to 34.6% of the Android app size to be submitted 
 `eas build—-platform android—-local` was used to build the Android app in a production app bundle format (.aab).
 
 Result:
-New architecture with bridgless mode:
-`expo.newArchEnabled = true`
+
+New architecture with bridgless mode (`expo.newArchEnabled = true`):
 
 33MB
 
-Old architecture with bridge:
-`expo.newArchEnabled = false`
+Old architecture with bridge (`expo.newArchEnabled = false`):
 
 50.5MB
 
