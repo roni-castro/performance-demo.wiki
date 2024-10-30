@@ -1,4 +1,3 @@
-
 # 1. Does the new react-native solves the problem of long flatlist showing white spaces?
 
    Not yet, but it has improved by displaying less whitespace for a shorter duration. This test was conducted using the latest version of Expo SDK 0.52 preview with `newArchEnabled=true`, which also activates `Bridgeless mode` by default. I ran the app in release mode with `npx expo start --no-dev --minify` in both cases.
@@ -25,29 +24,7 @@ Reference:
 > With the interlop layer, most legacy modules registered with React Native will be supported by the new native module system (TurboModules). 
 [Source](https://github.com/reactwg/react-native-new-architecture/discussions/154)
 
-## New architecture - Expo app with `newArchEnabled=true` in app.config (bridgeless mode)
-
-No bridge logs when calling a NativeModule [react-native-system-setting](https://github.com/c19354837/react-native-system-setting), scroll, touch the screen, set state, change the app background state...
-
-
-https://github.com/user-attachments/assets/8ab67326-4134-45a0-97ec-4ba5d67eff42
-
-Ignore the LogBox logs, they are not native.
-
-
-## Old Architecture - Expo app with `newArchEnabled=false` in app.config (bridge on)
-
-Bridge logs when calling a NativeModule [react-native-system-setting](https://github.com/c19354837/react-native-system-setting), scroll, touch the screen, set state, change the app background state...
-
-https://github.com/user-attachments/assets/b11470f8-f587-4108-98c2-f8850851f5f2
-
-![bridge logs when scrolling](https://github.com/user-attachments/assets/c7cbfafb-b98e-4869-992b-c970d2f27497)
-
-
-----
-## Observations:
-
-It was possible to see the bridge logs by adding this code to the root app component:
+To check the bridge logs, it was added this code to the root app component:
 ```js
 import MessageQueue from "react-native/Libraries/BatchedBridge/MessageQueue";
 
@@ -71,6 +48,28 @@ export default function App() {
   ...
 }
 ```
+
+## New architecture - Expo app with `newArchEnabled=true` in app.config (bridgeless mode)
+
+No bridge logs when calling a NativeModule [react-native-system-setting](https://github.com/c19354837/react-native-system-setting), scroll, touch the screen, set state, change the app background state...
+
+
+https://github.com/user-attachments/assets/8ab67326-4134-45a0-97ec-4ba5d67eff42
+
+Ignore the LogBox logs, they are not native.
+
+
+## Old Architecture - Expo app with `newArchEnabled=false` in app.config (bridge on)
+
+Bridge logs when calling a NativeModule [react-native-system-setting](https://github.com/c19354837/react-native-system-setting), scroll, touch the screen, set state, change the app background state...
+
+https://github.com/user-attachments/assets/b11470f8-f587-4108-98c2-f8850851f5f2
+
+![bridge logs when scrolling](https://github.com/user-attachments/assets/c7cbfafb-b98e-4869-992b-c970d2f27497)
+
+
+----
+## Observations:
 
 I've tested some random legacy Native view module and for example [react-native-text-input-mask](https://github.com/react-native-text-input-mask/react-native-text-input-mask) did not work in the new architecture and it was working in the old one.
 
