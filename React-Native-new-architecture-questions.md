@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/8a9ffe41-ce6e-456d-ae43-f813f930628b
 
 ----
 
-# 2. Does the new react-native really removed the whole bridge and even Native Modules that uses the old architecture will not communicate using the bridge?
+# 2. Has the new version of React Native completely eliminated the bridge architecture, and will Native Modules developed with the old architecture still be able to communicate effectively in this new setup?
 Yes, it was completely disabled. In dev mode we can no longer see any bridge logs, it is probably still running the old bridge logic in [interop layer](https://github.com/reactwg/react-native-new-architecture/discussions/135) for modules not yet compatible, but it shows 0 bridge logs for anything done in the app, like render, scroll, touch event... 
 
 This test was conducted using the latest version of Expo SDK 0.52 preview with `newArchEnabled=true`, which also activates `Bridgeless mode` by default, and `newArchEnabled=false`, which keeps the bridge activated.
@@ -45,6 +45,8 @@ https://github.com/user-attachments/assets/b11470f8-f587-4108-98c2-f8850851f5f2
 
 
 ----
+## Observations:
+
 It was possible to see the bridge logs by adding this code to the root app component:
 ```js
 import MessageQueue from "react-native/Libraries/BatchedBridge/MessageQueue";
@@ -70,6 +72,23 @@ export default function App() {
 }
 ```
 
+I've tested some random legacy Native view module and for example [react-native-text-input-mask](https://github.com/react-native-text-input-mask/react-native-text-input-mask) did not work in the new architecture and it was working in the old one.
 
+```js
+import TextInputMask from "react-native-text-input-mask";
 
+<TextInputMask
+  onChangeText={(formatted, extracted) => {}}
+  mask={"+1 ([000]) [000] [00] [00]"}
+  keyboardType="numeric"
+/>
+```
+
+### Old architecture this lib was working.
+
+https://github.com/user-attachments/assets/c11e3172-e4d1-44cc-be75-cbdf9a8b3df9
+
+### New architecture incompatibility of `react-native-text-input-mask` during runtime
+
+<img width="400" src="https://github.com/user-attachments/assets/0e98410c-77bf-430a-b046-75e91db5f647" />
 
