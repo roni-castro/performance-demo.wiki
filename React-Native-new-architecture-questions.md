@@ -1,6 +1,6 @@
 # 1. Does the new react-native solves the problem of long flatlist showing white spaces?
 
-   Not yet, but it has improved by displaying less whitespace for a shorter duration. This test was conducted using the latest version of Expo SDK 0.52 preview with `newArchEnabled=true`, which also activates `Bridgeless mode` by default. I ran the app in release mode with `npx expo start --no-dev --minify` in both cases.
+   Not yet, but it has improved by displaying less whitespace for a shorter duration. This test was conducted using the latest version of Expo SDK 52 preview with `newArchEnabled=true`, which also activates `Bridgeless mode` by default. I ran the app in release mode with `npx expo start --no-dev --minify` in both cases.
 ![expo newArchEnabled and Bridgeless mode activated](https://github.com/user-attachments/assets/5c69acea-9e91-4691-a9ef-d8545159312f)
 
 Old Architecture - Expo app with `newArchEnabled=false` in app.config (bridge on)
