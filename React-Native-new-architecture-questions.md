@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/8a9ffe41-ce6e-456d-ae43-f813f930628b
 
 ----
 
-# 2. Has the new version of React Native completely eliminated the bridge architecture, and will Native Modules developed with the old architecture still be able to communicate effectively in this new setup?
+# 2. Has the new version of React Native completely eliminated the bridge initialization, and will Native Modules developed with the old architecture still be able to communicate effectively in this new setup?
 Yes, it was completely disabled. In dev mode we can no longer see any bridge logs, it is probably still running the old bridge logic in [interop layer](https://github.com/reactwg/react-native-new-architecture/discussions/135) for modules not yet compatible, but it shows 0 bridge logs for anything done in the app, like render, scroll, touch event... 
 
 This test was conducted using the latest version of Expo SDK 0.52 preview with `newArchEnabled=true`, which also activates `Bridgeless mode` by default, and `newArchEnabled=false`, which keeps the bridge activated.
