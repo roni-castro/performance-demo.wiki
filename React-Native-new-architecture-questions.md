@@ -124,6 +124,7 @@ Observation:
 I didn't test iOS. (I no longer pay US$99 for Apple every year, just to be able to build an iOS app 😄)
 
 # 4. Does the new architecture improve TTI (Time to Interactive)?
-
+Difficult to measure, because the app does not have many modules, and start-up time is about 1s. 
+TODO: test using Shopify performance tool or sentry
 
 
