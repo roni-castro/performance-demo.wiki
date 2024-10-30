@@ -102,13 +102,13 @@ Yes, this demo app was reduced to 34.6% of the Android app size to be submitted 
 
 Result:
 
-New architecture with bridgless mode (`expo.newArchEnabled = true`):
+* New architecture with bridgless mode (`expo.newArchEnabled = true`):
 
-33MB
+  .aab size: 33MB
 
-Old architecture with bridge (`expo.newArchEnabled = false`):
+* Old architecture with bridge (`expo.newArchEnabled = false`):
 
-50.5MB
+  .aab size: 50.5MB
 
 ![compare aab new and old architecture](https://github.com/user-attachments/assets/0e7803cf-68d6-406b-bd76-c54bc1184981)
 
