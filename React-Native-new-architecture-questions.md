@@ -69,7 +69,7 @@ https://github.com/user-attachments/assets/b11470f8-f587-4108-98c2-f8850851f5f2
 
 
 ----
-## Observations:
+### Observations:
 
 I've tested some random legacy Native view module and for example [react-native-text-input-mask](https://github.com/react-native-text-input-mask/react-native-text-input-mask) did not work in the new architecture and it was working in the old one.
 
@@ -90,4 +90,26 @@ https://github.com/user-attachments/assets/c11e3172-e4d1-44cc-be75-cbdf9a8b3df9
 ### New architecture incompatibility of `react-native-text-input-mask` during runtime
 
 <img width="400" src="https://github.com/user-attachments/assets/0e98410c-77bf-430a-b046-75e91db5f647" />
+
+---
+
+# 3. Does the new architecture improve the app size?
+
+Yes, for this demo app it was reduced 34.6% o the Android app size to be submitted to the PlayStore.
+
+It was used `eas build --platform android --local` to build the Android app in a production app bundle format (.aab).
+
+Result:
+`expo.newArchEnabled = true`
+33MB
+
+`expo.newArchEnabled = false`
+50.5MB
+
+![compare aab new and old architecture](https://github.com/user-attachments/assets/0e7803cf-68d6-406b-bd76-c54bc1184981)
+
+Observation:
+I didn't tested iOS. (I no longer pay US$99 for Apple every year, just to be able to build an iOS app)
+
+# 4. Does the new architecture improve TTI (Time to Interactive)?
 
