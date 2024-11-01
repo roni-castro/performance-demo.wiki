@@ -102,6 +102,7 @@ flashlight report $REPORTS_PATH --output-dir $REPORTS_PATH
 - Both allow to load of remote animation.
 - Both local files have similar sizes.
 - Both FPS look similar.
+
 The difference is probably in the tool itself. 
 - Rive is more complicated to install and use, as it currently [does not support Expo managed workflow](https://github.com/rive-app/rive-react-native/issues/185) and had to install [expo-custom-assets](https://github.com/Malaa-tech/expo-custom-assets) for managing rive local asset. 
 - Both do not support web by default and need to install another lib, but Rive is much more complicated, because it has a very different contract and had to create a `Rive` and `Rive.web` component, and still got some bugs.
