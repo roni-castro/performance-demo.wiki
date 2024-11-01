@@ -101,9 +101,10 @@ flashlight report $REPORTS_PATH --output-dir $REPORTS_PATH
 - Both have very similar performances nowadays, considering CPU and RAM, but Rive seems to use more CPU. 
 - Both allow to load of remote animation.
 - Both local files have similar sizes.
+- Both FPS look similar.
 The difference is probably in the tool itself. 
 - Rive is more complicated to install and use, as it currently [does not support Expo managed workflow](https://github.com/rive-app/rive-react-native/issues/185) and had to install [expo-custom-assets](https://github.com/Malaa-tech/expo-custom-assets) for managing rive local asset. 
 - Both do not support web by default and need to install another lib, but Rive is much more complicated, because it has a very different contract and had to create a `Rive` and `Rive.web` component, and still got some bugs.
-- For remote, it requires an internet connection at least once to download the animation; otherwise, nothing displays.
+- For remote, it requires an internet connection at least once to download the animation; otherwise, nothing displays. Both cache the animation, when fetched once.
     ![No Internet Shows No Animation](https://github.com/user-attachments/assets/08095a49-6457-44f9-9154-795e93e8f0e4)
 
