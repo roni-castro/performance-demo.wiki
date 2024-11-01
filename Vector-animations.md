@@ -7,6 +7,9 @@ This document presents performance tests conducted on vector animations using li
 - Vector animation using Lottie
 - Vector animation using Rive
 
+https://github.com/user-attachments/assets/a475719b-9138-44c5-9755-4569b2aa6bfd
+
+
 ### Test Methodology
 An end-to-end (E2E) test was performed where the app is opened, and buttons for each solution are tapped to initiate the performance test. The animation runs automatically and restarts once.
 
