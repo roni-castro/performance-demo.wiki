@@ -13,6 +13,10 @@ Old Architecture - Expo app with `newArchEnabled=false` in app.config (bridge on
 https://github.com/user-attachments/assets/8be24c00-3630-40a1-baf2-066c9a5e4310
 
 
+Flashlight performance downgraded performance in react native 0.76
+
+![list with two columns performance test](https://github.com/user-attachments/assets/d7181257-4382-408b-a89f-053114c89be6)
+
 ----
 
 # 2. Has the new version of React Native completely eliminated the bridge initialization, and will Native Modules developed with the old architecture still be able to communicate effectively in this new setup?
