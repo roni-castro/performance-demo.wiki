@@ -122,12 +122,13 @@ There's no difference in the JS bundle size (4.1MB) for both Android and iOS.
 
 ![compare_js_bundle_size](https://github.com/user-attachments/assets/dd649d22-552a-48dc-ba6a-632c85752360)
 
-
 Observation:
 I didn't test iOS. (I no longer pay US$99 for Apple every year, just to be able to build an iOS app 😄)
 
-# 4. Does the new architecture improve TTI (Time to Interactive)?
-Difficult to measure, because the app does not have many modules, and start-up time is about 1s. 
-TODO: test using Shopify performance tool or sentry
+Sentry was used to measuring the performance impact, with two releases generated: one with `expo.newArchEnabled = false` and another with `expo.newArchEnabled = false`. 
+The result was a 5.4% reduction in Time to Interactive (TTI), but probably for the same reason as above, not because of the new arch.
+
+![TTI comparison new RN architecture](https://github.com/user-attachments/assets/c4be726a-8990-4313-bd60-8a4eacc534ed)
+
 
 
