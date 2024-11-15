@@ -125,7 +125,7 @@ There's no difference in the JS bundle size (4.1MB) for both Android and iOS.
 Observation:
 I didn't test iOS. (I no longer pay US$99 for Apple every year, just to be able to build an iOS app 😄)
 
-Sentry was used to measuring the performance impact, with two releases generated: one with `expo.newArchEnabled = false` and another with `expo.newArchEnabled = false`. 
+Sentry was used to measuring the performance impact, with two releases generated: one with `expo.newArchEnabled = true` and another with `expo.newArchEnabled = false`. 
 The result was a 5.4% reduction in Time to Interactive (TTI), but probably for the same reason as above, not because of the new arch.
 
 ![TTI comparison new RN architecture](https://github.com/user-attachments/assets/c4be726a-8990-4313-bd60-8a4eacc534ed)
