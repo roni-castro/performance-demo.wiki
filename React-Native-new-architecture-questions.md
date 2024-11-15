@@ -130,7 +130,7 @@ I didn't test iOS. (I no longer pay US$99 for Apple every year, just to be able 
 # 4. Does the new architecture improve TTI?
 
 Sentry was used to measuring the performance impact, with two releases generated: one with `expo.newArchEnabled = true` and another with `expo.newArchEnabled = false` using Expo SDK 52. 
-The result was a 5.4% reduction in Time to Interactive (TTI), but probably for the same reason as above, not because of the new arch.
+The result was a 5.4% reduction in Time to Interactive (TTI), but probably for the same reason of [change in libreactnative.so](https://reactnative.dev/blog/2024/10/23/release-0.76-new-architecture#android-apps-are-38mb-smaller-thanks-to-native-library-merging), not because of the new arch.
 
 ![TTI comparison new RN architecture](https://github.com/user-attachments/assets/c4be726a-8990-4313-bd60-8a4eacc534ed)
 
